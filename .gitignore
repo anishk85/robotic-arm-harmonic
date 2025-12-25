@@ -1,0 +1,37 @@
+# ROS 2 Build Artifacts
+build/
+install/
+log/
+
+# Colcon
+.colcon_install_layout
+.colcon_subdirectory_identification
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Test/Debug Files
+test_*.py
+build_log.txt
+*.gv
+*.pdf
+setup_gz.sh
+harmonic.sh
+hold_position.py
+
+# Documentation
+GAZEBO_CONTROL_FIX.md
+SYSTEM_STATUS.md
+MOVEIT_SETUP_GUIDE.md
